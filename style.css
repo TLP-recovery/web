@@ -1,0 +1,976 @@
+/* =========================================================================
+   SC-MAN Mobile App Guides — shared styles
+   Used by index.html (portal), yard-mgt.html, receiving.html.
+   dry-bulk.html keeps its own inline styles (separate Mountain Reload site).
+   ========================================================================= */
+
+:root {
+  /* Brand: navy header + warm callout accent. Orange remains the dominant
+     "attention" color (numbered circles, primary buttons). Green is reserved
+     for confirmation / "you did it" moments to stop overloading orange. */
+  --navy: #1E3A5F;
+  --navy-deep: #1A2330;
+  --navy-soft: #5C6773;          /* alias of gray-body for readability */
+  --orange: #E89218;             /* T-09: dial down 1 stop from #F39C12 */
+  --orange-dk: #C87F0A;
+  --orange-soft: #FFF1D8;        /* T-09: tinted bg for notes */
+  --green: #2E8C5A;              /* T-09: confirmation semantic */
+  --green-soft: #E7F4ED;         /* T-09: confirmation bg */
+  --gray-body: #5C6773;
+  --gray-light: #E1E5EA;
+  --gray-fill: #F4F6F9;
+  --gray-bg: #F6F8FB;
+  --white: #FFFFFF;
+  --sidebar-w: 280px;
+  --topbar-h: 56px;
+  --callout-size: 28px;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--navy-deep);
+  background: var(--gray-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Top bar (matches dry-bulk.html visually) ---------------------- */
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--navy);
+  color: var(--white);
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  border-bottom: 3px solid var(--orange);
+  min-height: var(--topbar-h);
+}
+.topbar-title { font-size: 1.05rem; font-weight: 700; white-space: nowrap; }
+.topbar-tabs { display: flex; gap: 0.5rem; margin-left: auto; flex-wrap: wrap; }
+.tab {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.25);
+  color: var(--white);
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: inherit;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.15s;
+}
+.tab:hover { background: rgba(255,255,255,0.1); }
+.tab.active { background: var(--orange); border-color: var(--orange); color: var(--navy-deep); }
+
+/* ---------- Layout -------------------------------------------------------- */
+
+.layout { display: flex; width: 100%; }
+
+.sidebar {
+  width: var(--sidebar-w);
+  flex-shrink: 0;
+  padding: 1.5rem 0.75rem 1.5rem 1rem;
+  position: sticky;
+  top: var(--topbar-h);
+  align-self: flex-start;
+  height: calc(100vh - var(--topbar-h));
+  overflow-y: auto;
+  background: var(--gray-bg);
+  border-right: 1px solid var(--gray-light);
+}
+.sidebar-heading {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--navy);
+  text-transform: uppercase;
+  margin: 0 0 0.5rem 0.5rem;
+}
+.sidebar-list { list-style: none; margin: 0; padding: 0; }
+.sidebar-list a {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.5rem 0.7rem;
+  border-radius: 6px;
+  color: var(--navy-deep);
+  text-decoration: none;
+  font-size: 0.9rem;
+  line-height: 1.3;
+  border-left: 3px solid transparent;
+}
+.sidebar-list a:hover { background: rgba(243,156,18,0.08); }
+
+/* T-07: phase grouping + progress bar + scrollspy active state. */
+.sidebar-progress {
+  height: 4px;
+  background: var(--gray-light);
+  border-radius: 2px;
+  margin: 0 0.7rem 1rem;
+  overflow: hidden;
+}
+.sidebar-progress-bar {
+  height: 100%;
+  width: 0;
+  background: var(--orange);
+  border-radius: 2px;
+  transition: width 0.25s ease-out;
+}
+.sidebar-phase {
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  color: var(--gray-body);
+  font-weight: 800;
+  text-transform: uppercase;
+  margin: 1rem 0 0.3rem 0.7rem;
+}
+.sidebar-list li.active a {
+  background: rgba(243,156,18,0.1);
+  color: var(--navy);
+  border-left-color: var(--orange);
+}
+.sidebar-tag {
+  font-weight: 700;
+  color: var(--orange-dk);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  flex-shrink: 0;
+  min-width: 2.5em;
+}
+.sidebar-title { flex: 1; }
+
+.main {
+  flex: 1;
+  padding: 1.5rem 2.5rem 4rem;
+  min-width: 0;
+  background: var(--white);
+}
+
+/* ---------- Hero ---------------------------------------------------------- */
+
+.hero {
+  background: var(--navy);
+  color: var(--white);
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  border-left: 6px solid var(--orange);
+}
+.hero-eyebrow {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--orange);
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+.hero-title { font-size: 2.25rem; font-weight: 700; margin: 0 0 0.75rem 0; line-height: 1.15; }
+.hero-subtitle { font-size: 1.1rem; color: #CFD8E3; margin: 0; }
+
+/* T-01: "you are here" phase strip. Lives in a sticky .phase-strip bar that
+   pins below the topbar so the reader always knows which phase they're in.
+   callouts.js auto-toggles .cur on the matching chip as the reader scrolls. */
+.phase-strip {
+  position: sticky;
+  top: var(--topbar-h);
+  z-index: 40;
+  background: var(--navy);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 0.55rem 1.25rem;
+}
+.hero-flow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.82rem;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+/* Hide the strip in edit mode — the editor banner needs the slot below the
+   topbar, and the chips aren't useful while authoring. */
+body.edit-mode .phase-strip { display: none; }
+.hero-flow .ph {
+  color: #CFD8E3;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.hero-flow .ph .num {
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-flow .ph.cur { color: #fff; font-weight: 700; }
+.hero-flow .ph.cur .num { background: var(--orange); color: var(--navy-deep); }
+.hero-flow .sep { color: rgba(255,255,255,0.3); font-size: 0.7rem; }
+
+/* ---------- Step -------------------------------------------------------- */
+
+.step {
+  margin: 2.75rem 0;
+  padding-top: 1.25rem;
+  scroll-margin-top: 80px;
+}
+.step + .step { border-top: 1px solid var(--gray-light); }
+
+/* T-04: References get a cream container + serif title so they read as
+   "look at this when X happens" rather than required-to-progress steps. */
+.step--reference {
+  background: linear-gradient(180deg, #F5F1E8 0%, #FAF6EE 100%);
+  border: 1px solid #E6DECB;
+  border-radius: 12px;
+  padding: 1.5rem 1.75rem 2rem;
+  margin: 2.75rem 0;
+}
+.step + .step--reference { border-top: none; }
+.step--reference .eyebrow {
+  background: var(--navy-deep);
+  color: #F5E7C7;
+  padding: 0.15rem 0.6rem;
+  border-radius: 3px;
+}
+.step--reference .step-title {
+  font-family: ui-serif, "Iowan Old Style", Georgia, serif;
+  font-weight: 600;
+  color: var(--navy-deep);
+}
+/* Ghost the sidebar Ref tags so they recede under numeric tags. */
+.sidebar-list a[href*="reference"] .sidebar-tag {
+  background: #EDF1F6;
+  color: var(--navy-soft);
+  padding: 0 0.35rem;
+  border-radius: 3px;
+}
+
+.step-header { max-width: 1100px; margin-bottom: 1.5rem; }
+.eyebrow-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.4rem;
+}
+.eyebrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--orange-dk);
+  text-transform: uppercase;
+}
+.step-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  color: var(--navy);
+}
+/* T-05: descriptor is the most useful sentence per step — promote from
+   caption-italic to a real subtitle in body color. */
+.descriptor {
+  font-size: 1.15rem;
+  color: var(--navy-deep);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5;
+  max-width: 62ch;
+  margin: 0;
+}
+
+/* Two-column layout: figure(s) on left, callout list on right.
+   .annotated-screens holds one or more figures.
+   .callout-list goes alongside. */
+.step-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+/* When a single-screen step has an explicit figure width, collapse the image
+   grid column to exactly the figure's visual width. The 0.45 factor matches
+   the image-column fraction of the default grid (1.2fr / 2.2fr ≈ 0.545; we
+   use 0.45 to leave a small breathing margin). Width values in JSON stay as
+   "% of original image column", so existing data needs no migration.
+   Callouts.js toggles the `.has-fitted-image` class and sets `--img-pct`. */
+.step-body.has-fitted-image {
+  grid-template-columns: calc(var(--img-pct, 77%) * 0.45) minmax(0, 1fr);
+  gap: 1.5rem;
+}
+.step-body.has-fitted-image > .annotated-screens.one-screen > .annotated {
+  /* Override the inline flex from data-width: let the figure fill its (now
+     correctly sized) cell instead of being a percentage of it. */
+  flex: 1 1 100%;
+  max-width: 100%;
+}
+
+/* ---------- Annotated screens (the Phase 1 render target) --------------- */
+
+/* Container that may hold one or two figures side by side */
+.annotated-screens {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.annotated-screens.two-screens > .annotated {
+  flex: 1 1 calc(50% - 0.5rem);
+  min-width: 0;
+}
+.annotated-screens.one-screen > .annotated {
+  flex: 1 1 100%;
+}
+
+/* A single figure: image with absolutely-positioned callout circles on top */
+.annotated {
+  position: relative;
+  margin: 0;
+  display: block;
+  max-width: 100%;
+}
+.annotated img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  object-position: top center;
+  border-radius: 8px;
+  border: 1px solid var(--gray-light);
+  background: var(--white);
+}
+/* T-02: keep the iPad screenshot visible while the reader scrolls a long
+   callout list on wide layouts. Disabled below 1200px so the mobile/iPad
+   reading flow stacks normally. */
+@media (min-width: 1200px) {
+  .step-body .annotated-screens {
+    position: sticky;
+    top: calc(var(--topbar-h) + 1rem);
+    align-self: start;
+  }
+}
+.annotated figcaption {
+  font-size: 0.82rem;
+  color: var(--gray-body);
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+/* T-08: inset-zoom layout. A second screen with `insetOf: N` renders here as
+   an overlay inside parent figure[N]. left/top/width come from insetPosition. */
+.annotated-inset {
+  position: absolute;
+  background: var(--white);
+  border: 2px solid var(--orange);
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  z-index: 2;
+  /* The figure's width/height are unknown at parse time, but left/top/width
+     percentages are relative to the parent figure box. */
+}
+.annotated-inset img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.annotated-inset .callout {
+  /* Callouts inside an inset are positioned with x/y relative to the inset. */
+  width: calc(var(--callout-size) * 0.85);
+  height: calc(var(--callout-size) * 0.85);
+  font-size: 0.78rem;
+}
+.annotated-inset-label {
+  position: absolute;
+  bottom: -1.4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--navy-deep);
+  color: var(--white);
+  padding: 0.18rem 0.55rem;
+  border-radius: 3px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+}
+/* A subtle connector dot pointing from the inset back toward its anchor. */
+.annotated-inset::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 10px;
+  height: 10px;
+  background: var(--orange);
+  border-radius: 50%;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+}
+
+/* The orange numbered circle */
+.callout {
+  position: absolute;
+  width: var(--callout-size);
+  height: var(--callout-size);
+  border-radius: 50%;
+  background: var(--orange);
+  color: var(--navy-deep);
+  font-weight: 800;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--white);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.35);
+  /* x/y are applied inline as left/top percentages by callouts.js;
+     transform centers the circle on that coordinate. */
+  transform: translate(-50%, -50%);
+  user-select: none;
+  pointer-events: auto;
+  z-index: 2;
+}
+
+/* ---------- Callout list (matches the numbered circles) ----------------- */
+
+.callout-list-wrap {
+  max-width: 720px;
+}
+.callouts-heading {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--orange-dk);
+  margin: 0 0 0.75rem 0;
+}
+.callout-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.callout-list li {
+  display: grid;
+  grid-template-columns: var(--callout-size) 1fr;
+  gap: 0.75rem;
+  align-items: start;
+  margin: 0.5rem 0;
+}
+/* Numbered marker is driven by [data-callout-index] so text-only items
+   (which lack the attribute) naturally render with no number.
+   T-03: outlined (transparent bg + colored border + colored text) so the
+   image-side circle stays the primary emphasis. */
+.callout-list li[data-callout-index]::before {
+  content: attr(data-callout-index);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--callout-size);
+  height: var(--callout-size);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--orange-dk);
+  font-weight: 800;
+  font-size: 0.85rem;
+  border: 1.5px solid var(--orange);
+  flex-shrink: 0;
+}
+/* Text-only callouts: no circle on the image, no number badge in the list.
+   The item still appears in the list — useful for summary / "keep going"
+   notes that describe the whole screen rather than a single spot. */
+.callout-list li.text-only {
+  grid-template-columns: 1fr;
+  padding-left: 0.25rem;
+  border-left: 3px solid var(--orange);
+  padding-left: 0.7rem;
+  margin: 0.75rem 0;
+}
+.callout-list .callout-text {
+  font-size: 0.95rem;
+  color: var(--navy-deep);
+  line-height: 1.45;
+}
+.callout-list .callout-title {
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 0.1rem;
+}
+.callout-list .callout-body {
+  color: var(--gray-body);
+  /* Preserve line breaks the operator typed in the body textarea (Enter key
+     and blank lines), while still wrapping long single lines normally. */
+  white-space: pre-line;
+}
+
+/* ---------- Loading / error states -------------------------------------- */
+
+.annotated-screens.loading,
+.annotated-screens.error {
+  min-height: 200px;
+  background: var(--gray-fill);
+  border: 1px dashed var(--gray-light);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--gray-body);
+  font-size: 0.9rem;
+}
+.annotated-screens.error { color: #B0463F; border-color: #E2B6B2; background: #FBF2F1; }
+
+/* ---------- Notes & callout panels (carried from dry-bulk style) -------- */
+
+.note {
+  background: var(--orange-soft);
+  border-left: 4px solid var(--orange);
+  padding: 0.7rem 0.95rem;
+  margin: 1rem 0 0;
+  border-radius: 4px;
+  font-size: 0.92rem;
+}
+.note strong { color: var(--navy); }
+/* T-09: confirmation/success variant — use for "you did it" tips. */
+.note.confirm {
+  background: var(--green-soft);
+  border-left-color: var(--green);
+}
+.note.confirm strong { color: var(--green); }
+
+/* T-06: keycap convention for in-app control names. Authors write [[Locate|green]]
+   in any callout title/body and callouts.js renders it as a styled badge. */
+.key {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: var(--white);
+  border: 1px solid #D5DBE2;
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  padding: 0.05rem 0.45rem;
+  font-weight: 700;
+  color: var(--navy-deep);
+  font-size: 0.92em;
+  line-height: 1.4;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+  white-space: nowrap;
+  vertical-align: 0.05em;
+}
+.key--red    { color: #B0463F; border-color: #E2B6B2; }
+.key--green  { color: var(--green); border-color: #BFE0CC; }
+.key--orange { color: var(--orange-dk); border-color: #F0CB8F; }
+.key--blue   { color: #2A6FDB; border-color: #B6CCF0; }
+
+/* T-10: per-step prev/next navigation footer. Auto-injected by callouts.js. */
+.step-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--gray-light);
+  font-size: 0.92rem;
+}
+.step-foot a {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  text-decoration: none;
+  color: var(--navy-deep);
+  font-weight: 700;
+}
+.step-foot .prev { color: var(--gray-body); }
+.step-foot .arrow {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: var(--navy-deep);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+}
+.step-foot .center {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray-body);
+  font-weight: 800;
+}
+.step-foot a[aria-disabled="true"] { opacity: 0.35; pointer-events: none; }
+/* Inside a .step--reference, blend the border-top of the footer with the
+   cream container by removing its hard rule. */
+.step--reference .step-foot { border-top: 1px solid #E6DECB; }
+
+/* ---------- Responsive --------------------------------------------------- */
+
+@media (max-width: 1200px) {
+  .step-body { grid-template-columns: 1fr; }
+}
+@media (max-width: 900px) {
+  .main { padding: 1rem 1.25rem 3rem; }
+  .step-title { font-size: 1.4rem; }
+  .hero { padding: 1.5rem 1.25rem; }
+  .hero-title { font-size: 1.6rem; }
+  .annotated-screens.two-screens > .annotated { flex: 1 1 100%; }
+}
+@media (max-width: 760px) {
+  .topbar { padding: 0.6rem 0.9rem; gap: 0.6rem; flex-wrap: wrap; }
+  .layout { flex-direction: column; }
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: static;
+    border-right: none;
+    border-bottom: 1px solid var(--gray-light);
+  }
+}
+
+/* =========================================================================
+   EDIT MODE (loaded by editor.js when ?edit is in the URL)
+   Everything below is scoped under .edit-mode on <body> so the read-only
+   page is unaffected when ?edit is absent.
+   ========================================================================= */
+
+.edit-banner {
+  position: sticky;
+  top: var(--topbar-h);
+  z-index: 40;
+  background: #2C3E50;
+  color: var(--white);
+  padding: 0.6rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  border-bottom: 2px solid var(--orange);
+  font-size: 0.9rem;
+}
+.edit-banner .edit-label {
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--orange);
+  font-size: 0.78rem;
+}
+.edit-banner .edit-hint {
+  color: #C8D2DA;
+  font-size: 0.85rem;
+  flex: 1;
+  min-width: 240px;
+}
+.edit-banner .edit-status {
+  font-size: 0.82rem;
+  color: #B6C2CC;
+  margin-left: auto;
+}
+.edit-banner .edit-status.error { color: #FFB4AC; }
+.edit-banner .edit-status.ok    { color: #B5E8B0; }
+
+.edit-btn {
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.4rem 0.85rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.25);
+  background: transparent;
+  color: var(--white);
+  cursor: pointer;
+}
+.edit-btn:hover { background: rgba(255,255,255,0.08); }
+.edit-btn.primary {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--navy-deep);
+}
+.edit-btn.primary:hover { background: #E6900B; }
+.edit-btn.danger {
+  color: #FFB4AC;
+  border-color: rgba(255,180,172,0.4);
+}
+.edit-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+/* Inline toast for save success */
+.edit-toast {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  background: var(--navy-deep);
+  color: var(--white);
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.25);
+  border-left: 4px solid #6FCF6F;
+  z-index: 1000;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.2s, transform 0.2s;
+  pointer-events: none;
+}
+.edit-toast.visible { opacity: 1; transform: translateY(0); }
+.edit-toast.error { border-left-color: #E07B72; }
+
+/* In edit mode the image surface is interactive: hover hint + add-cursor */
+body.edit-mode .annotated img {
+  cursor: crosshair;
+}
+
+/* List items are clickable in edit mode — needed for text-only callouts that
+   don't have a circle to click on the image. */
+body.edit-mode .callout-list li {
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 0.25rem 0.5rem;
+  margin: 0.4rem -0.5rem;
+  transition: background 0.1s;
+}
+body.edit-mode .callout-list li:hover {
+  background: rgba(243,156,18,0.08);
+}
+body.edit-mode .annotated:hover img {
+  outline: 2px dashed rgba(243,156,18,0.4);
+  outline-offset: 2px;
+}
+
+/* Callouts become draggable. Slight grow on hover so the user can tell. */
+body.edit-mode .callout {
+  cursor: grab;
+  transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+}
+body.edit-mode .callout:hover {
+  transform: translate(-50%, -50%) scale(1.12);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.45);
+}
+body.edit-mode .callout.dragging {
+  cursor: grabbing;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.55);
+}
+
+/* Per-step toolbar (Add/Remove screen) */
+body.edit-mode .step-toolbar {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin: 0 0 1rem 0;
+}
+body:not(.edit-mode) .step-toolbar { display: none; }
+
+.step-toolbar .edit-btn {
+  background: var(--white);
+  color: var(--navy);
+  border-color: var(--gray-light);
+}
+.step-toolbar .edit-btn:hover { background: var(--gray-fill); border-color: var(--orange); }
+
+/* Inline editor popover that appears over the image when a callout is clicked */
+.callout-editor {
+  position: absolute;
+  z-index: 5;
+  background: var(--white);
+  border: 1px solid var(--gray-light);
+  border-top: 3px solid var(--orange);
+  border-radius: 8px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.22);
+  padding: 0.85rem;
+  width: min(320px, 90%);
+  font-size: 0.88rem;
+  color: var(--navy-deep);
+}
+.callout-editor h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--orange-dk);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.callout-editor h4 .num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: var(--navy-deep);
+  font-size: 0.8rem;
+}
+.callout-editor h4 .num.text-only {
+  background: transparent;
+  border: 2px solid var(--orange);
+  color: var(--orange-dk);
+}
+.callout-editor label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gray-body);
+  margin: 0.5rem 0 0.25rem;
+}
+.callout-editor input[type="text"],
+.callout-editor textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.4rem 0.55rem;
+  border: 1px solid var(--gray-light);
+  border-radius: 5px;
+  background: var(--white);
+  color: var(--navy-deep);
+  box-sizing: border-box;
+}
+.callout-editor textarea { min-height: 80px; resize: vertical; }
+.callout-editor input[type="text"]:focus,
+.callout-editor textarea:focus {
+  outline: none;
+  border-color: var(--orange);
+  box-shadow: 0 0 0 2px rgba(243,156,18,0.2);
+}
+.callout-editor .row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+.callout-editor .editor-btn {
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.35rem 0.7rem;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 1px solid var(--gray-light);
+  background: var(--white);
+  color: var(--navy-deep);
+}
+.callout-editor .editor-btn:hover { background: var(--gray-fill); }
+.callout-editor .editor-btn.primary {
+  background: var(--orange);
+  color: var(--navy-deep);
+  border-color: var(--orange);
+}
+.callout-editor .editor-btn.danger {
+  color: #B0463F;
+  border-color: #E2B6B2;
+}
+.callout-editor .editor-btn.danger:hover { background: #FBF2F1; }
+
+/* Reorder arrows — small ← / → buttons on each figure in multi-screen steps.
+   Visible only in edit mode; hidden on the array endpoints. */
+.annotated-reorder { display: none; }
+body.edit-mode .annotated-reorder {
+  display: flex;
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  gap: 4px;
+  z-index: 3;
+}
+body.edit-mode .annotated-reorder button {
+  width: 28px;
+  height: 22px;
+  border-radius: 4px;
+  border: 1px solid var(--gray-light);
+  background: var(--white);
+  color: var(--navy);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+}
+body.edit-mode .annotated-reorder button:hover:not(:disabled) {
+  background: var(--orange);
+  color: var(--navy-deep);
+  border-color: var(--orange);
+}
+body.edit-mode .annotated-reorder button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* Resize handle — bottom-right corner of each figure, edit mode only */
+.annotated-resize {
+  display: none;
+}
+body.edit-mode .annotated-resize {
+  display: block;
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--orange);
+  border: 2px solid var(--white);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.35);
+  cursor: nwse-resize;
+  z-index: 3;
+  touch-action: none;
+}
+body.edit-mode .annotated-resize::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-right: 2px solid var(--navy-deep);
+  border-bottom: 2px solid var(--navy-deep);
+  border-bottom-right-radius: 4px;
+  opacity: 0.65;
+}
+body.edit-mode .annotated-resize:hover,
+body.edit-mode .annotated-resize.resizing {
+  transform: scale(1.15);
+}
+
+/* Live width readout while dragging the handle */
+.annotated-width-tag {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  background: var(--navy-deep);
+  color: var(--white);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  pointer-events: none;
+  z-index: 4;
+}
+
+/* "Unsaved changes" indicator on the banner */
+.edit-banner .dirty-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--orange);
+  display: none;
+}
+body.edit-dirty .edit-banner .dirty-dot { display: inline-block; }

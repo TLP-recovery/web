@@ -1,0 +1,839 @@
+{
+  "guide": "yard-mgt",
+  "version": 1,
+  "notes": "Phase 3 batch migration. Step text from the original index.html, image x/y positions are estimates \u2014 open with ?edit to refine. Step 19 and the Anytime reference use best-guess images that Daniel may want to swap.",
+  "steps": [
+    {
+      "id": "ym-step-1-clock-in",
+      "title": "Clock In",
+      "eyebrow": "STEP 1",
+      "descriptor": "Confirm you're clocked in, then open Yard Management.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-clock-in.jpg",
+          "alt": "Clock In",
+          "callouts": [
+            {
+              "x": 40.6627,
+              "y": 7.4358,
+              "title": "Your login",
+              "text": "Your name and email show at the top so you know you're signed in to the right account."
+            },
+            {
+              "x": 21.6868,
+              "y": 14.3495,
+              "title": "Clock-in status",
+              "text": "\u201cOut of Terminal\u201d shows your current state and your home terminal mileage. It updates once you start a job."
+            },
+            {
+              "x": 41.7054,
+              "y": 23.3372,
+              "title": "Clock Out button (green = clocked in)",
+              "text": "The button is green and labeled Clock Out because you're already clocked in. Only press it at the end of your shift."
+            },
+            {
+              "x": 23.1465,
+              "y": 37.1645,
+              "title": "Lunch breaks",
+              "text": "Tap Lunch 1 Start or Lunch 2 Start to log a meal break. Payroll Time keeps running across the bottom."
+            },
+            {
+              "x": 71.7332,
+              "y": 53.066,
+              "title": "Tap Yard Management",
+              "text": "From here you'll choose Yard Management to start loading a truck. Fuel Loads and Container Onsite Check aren't covered in this guide."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "start"
+    },
+    {
+      "id": "ym-step-2-select-terminal-open-loads",
+      "title": "Select Terminal & Open Loads",
+      "eyebrow": "STEP 2",
+      "descriptor": "Tap your terminal, then choose Planned Loads or All Loads.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-select-terminal.jpg",
+          "alt": "Select Terminal & Open Loads",
+          "callouts": [
+            {
+              "x": 9.17518,
+              "y": 7.5593,
+              "title": "Back arrow",
+              "text": "Returns you to the Clock In screen if you opened Yard Management by mistake."
+            },
+            {
+              "x": 27.1085,
+              "y": 52.0652,
+              "title": "Tap your terminal",
+              "text": "Pick the location you're working today \u2014 Napa here. The row turns orange to confirm your choice."
+            },
+            {
+              "x": 80.9084,
+              "y": 30.6364,
+              "title": "Plan Date",
+              "text": "Defaults to today. If you're pre-loading tomorrow's trucks, tap the pill and set it to tomorrow's date \u2014 Planned Loads then shows what's scheduled for that day."
+            },
+            {
+              "x": 95.0882,
+              "y": 45.2362,
+              "title": "Planned Loads",
+              "text": "Loads the transportation department has scheduled onto house trucks for the selected date."
+            },
+            {
+              "x": 95.9223,
+              "y": 63.6037,
+              "title": "Tap All Loads",
+              "text": "Everything in the queue \u2014 house trucks plus will-call trucks. We use All Loads in this example."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "start"
+    },
+    {
+      "id": "ym-step-3-choose-a-load",
+      "title": "Choose a Load",
+      "eyebrow": "STEP 3",
+      "descriptor": "Find the load you're going to pull and tap to open it.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-terminal-load-list.jpg",
+          "alt": "Choose a Load",
+          "callouts": [
+            {
+              "x": 11.0519,
+              "y": 9.8288,
+              "title": "Search",
+              "text": "Type a load, BOL, or shipper number to filter the list when there are dozens of loads to scan."
+            },
+            {
+              "x": 29.6108,
+              "y": 13.9711,
+              "title": "Terminal banner",
+              "text": "Confirms which yard's loads you're looking at \u2014 Napa (Fontana) here."
+            },
+            {
+              "x": 13.1372,
+              "y": 23.8831,
+              "title": "Load number",
+              "text": "The bold value next to \u201cLoad:\u201d is the primary identifier. Customer numbers (1039697), shipper formats (1039965BOX), and system-generated codes (P1278433) all appear together."
+            },
+            {
+              "x": 33.9899,
+              "y": 32.0198,
+              "title": "Assigned Driver",
+              "text": "Tells you who's picking up. A name (e.g., Villa, Pancho) is a scheduled house-truck driver. \u201cwill call\u201d means a will-call truck \u2014 the customer's own driver. No line at all means no driver yet."
+            },
+            {
+              "x": 79.2402,
+              "y": 55.0984,
+              "title": "Tap a load to open",
+              "text": "Tap anywhere on the row to open the load details. In this example we'll tap 860482BOX (highlighted)."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "start"
+    },
+    {
+      "id": "ym-step-4-load-details",
+      "title": "Load Details",
+      "eyebrow": "STEP 4",
+      "descriptor": "Open the menu (top right) to access load actions.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-load-details.jpg",
+          "alt": "Load Details",
+          "callouts": [
+            {
+              "x": 90.0836,
+              "y": 5.7121,
+              "title": "Tap the menu (top right)",
+              "text": "Opens the load actions menu \u2014 that's the next screen and where you'll go from here."
+            },
+            {
+              "x": 40.6627,
+              "y": 3.445,
+              "title": "Load details",
+              "text": "Mostly reference numbers \u2014 Load, BOL, Shipper Number, Payor Ref, etc. Use these to confirm you opened the right load."
+            },
+            {
+              "x": 19.6015,
+              "y": 92.3493,
+              "title": "Driver Signature",
+              "text": "Greyed out \u2014 you can't collect the driver's signature until the load is marked complete."
+            },
+            {
+              "x": 55.4681,
+              "y": 91.8634,
+              "title": "Select BOL Items",
+              "text": "Opens the list of items on the bill of lading so you can mark each one as loaded."
+            },
+            {
+              "x": 87.3727,
+              "y": 92.0254,
+              "title": "Loading Complete",
+              "text": "Marks the load as fully loaded. Only tap this once every item is on the truck."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "start"
+    },
+    {
+      "id": "ym-step-5-the-action-menu",
+      "title": "The Action Menu",
+      "eyebrow": "STEP 5",
+      "descriptor": "Tap Assign to Driver \u2014 the first step in loading a truck.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-action-menu.jpg",
+          "alt": "The Action Menu",
+          "callouts": [
+            {
+              "x": 98.0076,
+              "y": 9.253,
+              "title": "The Action Menu",
+              "text": "Tapping the hamburger opens this list of load actions. We'll cover each one as we use it \u2014 two are skipped in this guide, the rest are coming up step by step."
+            },
+            {
+              "x": 60.8898,
+              "y": 9.7391,
+              "title": "Skipped today",
+              "text": "Assign to Warehouse Staff is for a manager assigning the load to specific staff. \nSet Stage Location flags where the staged items wait for the truck. Both are typically handled before you arrive at the load."
+            },
+            {
+              "x": 86.7471,
+              "y": 18.0022,
+              "title": "Tap Assign to Driver",
+              "text": "The first step in loading a truck \u2014 the driver must be on the load before anything else happens. Some loads already show a name from the office (see Step 3); if yours doesn't, you assign it here."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "prep"
+    },
+    {
+      "id": "ym-step-6-select-the-driver",
+      "title": "Select the Driver",
+      "eyebrow": "STEP 6",
+      "descriptor": "Pick the driver, then tap Assign.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-assign-driver.jpg",
+          "alt": "Select the Driver",
+          "callouts": [
+            {
+              "x": 40.6627,
+              "y": 4.002,
+              "title": "Select Driver screen",
+              "text": "Tapping Assign to Driver brings you here \u2014 the list of drivers available for your terminal."
+            },
+            {
+              "x": 8.75813,
+              "y": 6.351,
+              "title": "Back",
+              "text": "Returns you to the action menu without making a change."
+            },
+            {
+              "x": 12.0946,
+              "y": 13.7893,
+              "title": "Search",
+              "text": "Type a name or phone number to filter the list when you have a lot of drivers to scan through."
+            },
+            {
+              "x": 36.0751,
+              "y": 47.4571,
+              "title": "Choose a driver",
+              "text": "Tap the driver hauling this load \u2014 Chuck Norris in this example. The row turns orange to confirm your selection."
+            },
+            {
+              "x": 82.7851,
+              "y": 6.5467,
+              "title": "Tap Assign",
+              "text": "Locks the driver onto the load. The app returns to Load Details with the driver now populated."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "prep"
+    },
+    {
+      "id": "ym-step-7-start-loading-the-truck",
+      "title": "Start Loading the Truck",
+      "eyebrow": "STEP 7",
+      "descriptor": "Three taps, in this order: Mark as LogIn \u2192 Start Loading \u2192 Select BOL Items.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-start-load.jpg",
+          "alt": "Start Loading the Truck",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 13.3961,
+              "title": "Mark as LogIn",
+              "text": "Tap this the moment the driver and truck pull up at your dock. Login tells the system the truck is here and ready."
+            },
+            {
+              "x": 55,
+              "y": 48.5608,
+              "title": "Start Loading",
+              "text": "Now tap Start Loading. This tells the system that you \u2014 the operator \u2014 are here and ready to begin loading."
+            },
+            {
+              "x": 40,
+              "y": 83.7254,
+              "title": "Select BOL Items",
+              "text": "Last, tap Select BOL Items to open the list of items on the bill of lading. (Note: in the menu this sits above Start Loading, but you tap it third.)"
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "prep"
+    },
+    {
+      "id": "ym-step-8-open-the-bol-items",
+      "title": "Open the BOL Items",
+      "eyebrow": "STEP 8",
+      "descriptor": "Each line on the bill of lading appears here. Counter shows what's still to load.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-select-bol-items.jpg",
+          "alt": "Open the BOL Items",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 37.8772,
+              "title": "Header detail",
+              "text": "Pinned summary of the load \u2014 Load, BOL, Driver, Stage Location, Withdrawal Comment. Stays visible while you work."
+            },
+            {
+              "x": 55,
+              "y": 87.7488,
+              "title": "Remaining to Load",
+              "text": "Counter shows how many BOL items still need loading. Starts at the full total (7 / 7 here) and ticks down with each Load Item tap."
+            },
+            {
+              "x": 40,
+              "y": 100.0,
+              "title": "Item rows",
+              "text": "Each row is one line on the bill of lading. Brown labels are field names; values appear next to them in black bold \u2014 Description, Mill, Pounds Gross, etc."
+            },
+            {
+              "x": 55,
+              "y": 100.0,
+              "title": "Detail (i) icon",
+              "text": "Opens an Item Details page for that specific line \u2014 see full details, take photos, log damage, or enter a Heat Number. Covered next."
+            },
+            {
+              "x": 40,
+              "y": 100.0,
+              "title": "Load Item",
+              "text": "Marks whichever rows are selected as loaded. You can pick one row at a time or several at once before tapping."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "load"
+    },
+    {
+      "id": "ym-step-9-select-items-to-load",
+      "title": "Select Items to Load",
+      "eyebrow": "STEP 9",
+      "descriptor": "Tap one or more rows \u2014 selected items turn orange. Counter doesn't change until you tap Load Item.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-bol-items-selected.jpg",
+          "alt": "Select Items to Load",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 13.6934,
+              "title": "Selected rows turn orange",
+              "text": "Tap any row to mark it for loading \u2014 the whole row turns orange to confirm. Tap again to deselect. You can pick several at once."
+            },
+            {
+              "x": 55,
+              "y": 37.657,
+              "title": "Unselected rows stay white",
+              "text": "Rows you haven't tapped stay in their normal color. They're still waiting for you to come back to them."
+            },
+            {
+              "x": 40,
+              "y": 61.6205,
+              "title": "Counter doesn't change yet",
+              "text": "Selecting doesn't decrement Remaining. It still reads 7 / 7 \u2014 nothing is logged as loaded until you tap Load Item."
+            },
+            {
+              "x": 55,
+              "y": 85.584,
+              "title": "Tap Load Item",
+              "text": "When the selection matches what's actually on the truck, tap Load Item. Every selected row is logged as loaded in one shot."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "load"
+    },
+    {
+      "id": "ym-step-10-mark-items-as-loaded",
+      "title": "Mark Items as Loaded",
+      "eyebrow": "STEP 10",
+      "descriptor": "After Load Item, selected rows get a green check \u2713 and the counter ticks down.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-bol-items-loaded.jpg",
+          "alt": "Mark Items as Loaded",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 13.6934,
+              "title": "Green check \u2713",
+              "text": "Each row that was selected when you tapped Load Item now has a green check on the left. The check means that item is on the truck."
+            },
+            {
+              "x": 55,
+              "y": 37.657,
+              "title": "Counter ticks down",
+              "text": "Remaining drops by the number of items just loaded. Here it went from 7 / 7 to 3 / 7 \u2014 four items loaded, three still pending."
+            },
+            {
+              "x": 40,
+              "y": 61.6205,
+              "title": "Pending rows",
+              "text": "Anything without a check is still waiting. Tap those rows next."
+            },
+            {
+              "x": 55,
+              "y": 85.584,
+              "title": "Repeat until 0",
+              "text": "Select the next batch, tap Load Item again. The load is fully loaded when Remaining hits 0 / 7."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "load"
+    },
+    {
+      "id": "ym-step-11-item-details",
+      "title": "Item Details",
+      "eyebrow": "STEP 11",
+      "descriptor": "Tap (i) on any BOL item to open this screen \u2014 photos, damage notes, and Heat Number for that specific line.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-item-details.jpg",
+          "alt": "Item Details",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 12.343,
+              "title": "Camera (top-right)",
+              "text": "Opens the photo screen for this specific line item \u2014 covered next. Photos taken from here are tied to this item, not the whole load."
+            },
+            {
+              "x": 55,
+              "y": 28.5947,
+              "title": "Item details",
+              "text": "Read-only summary \u2014 Description, Mill, Liner Ft, Pounds Gross, Warehouse Processed, Loaded state, and how many photos are already on file."
+            },
+            {
+              "x": 40,
+              "y": 44.7434,
+              "title": "Damage Comments",
+              "text": "Type a short note if this item is damaged. The office sees this on the load record."
+            },
+            {
+              "x": 55,
+              "y": 60.8922,
+              "title": "Heat Number",
+              "text": "If the mill heat number isn't already populated, enter it here. Saves a trip back to ask the lead."
+            },
+            {
+              "x": 40,
+              "y": 77.1439,
+              "title": "Load/Unload Item",
+              "text": "Loads just this one item or if you are viewing an item already marked loaded, you can Unload, remove the green check, from this item."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "load"
+    },
+    {
+      "id": "ym-step-12-document-an-item",
+      "title": "Document an Item",
+      "eyebrow": "STEP 12",
+      "descriptor": "Tapping the camera on Item Details opens this screen. Take photos of damage or scan related docs \u2014 attached to this specific line item.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-capture-page.jpg",
+          "alt": "Document an Item",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 12,
+              "title": "Photo Type",
+              "text": "Pick the category before you snap or scan \u2014 POD (proof of delivery), Other Doc, Damage, Loads, or Other Photo. The default is POD."
+            },
+            {
+              "x": 55,
+              "y": 33,
+              "title": "Comment",
+              "text": "Optional note describing what's in the photo. Useful for damage shots so the office understands what they're looking at."
+            },
+            {
+              "x": 40,
+              "y": 54,
+              "title": "Scan Docs",
+              "text": "Use this for paperwork \u2014 bills of lading, packing slips, signed documents. The app processes them as documents (multi-page friendly)."
+            },
+            {
+              "x": 55,
+              "y": 75,
+              "title": "Take Photos",
+              "text": "Use this for photos of damage, the loaded truck, the dock, or anything else visual. Photos taken here attach to this specific line item."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "load"
+    },
+    {
+      "id": "ym-step-13-all-items-loaded",
+      "title": "All Items Loaded",
+      "eyebrow": "STEP 13",
+      "descriptor": "Counter hits 0 / 7 \u2014 every row checked. Tap back to return to Load Details.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-all-items-loaded.jpg",
+          "alt": "All Items Loaded",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 13.6934,
+              "title": "0 / 7 Remaining",
+              "text": "Counter reads 0 \u2014 every line on the bill of lading has been logged as loaded. The truck has every item."
+            },
+            {
+              "x": 55,
+              "y": 49.6388,
+              "title": "Every row has \u2713",
+              "text": "Each row shows a green check on the left. If any row were missing one, you still had items to load."
+            },
+            {
+              "x": 40,
+              "y": 85.584,
+              "title": "Tap back",
+              "text": "Back arrow returns you to Load Details. From there, open the menu one more time to wrap up \u2014 POD photo, End Loading, Loading Complete."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "load"
+    },
+    {
+      "id": "ym-step-14-close-out-capture-the-pod",
+      "title": "Close Out: Capture the POD",
+      "eyebrow": "STEP 14",
+      "descriptor": "Open the menu again. Tap Photo/POD to grab the signed proof of delivery.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-pod-photo-prompt.jpg",
+          "alt": "Close Out: Capture the POD",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 100.0,
+              "title": "Tap Photo/POD",
+              "text": "Opens the same photo screen you saw at Step 12 \u2014 but photos taken from here attach to the LOAD as a whole, not a single line item. The next slide walks through capturing the signed proof of delivery."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "closeout"
+    },
+    {
+      "id": "ym-step-15-document-the-proof-of-delivery-pod",
+      "title": "Document the Proof of Delivery (POD)",
+      "eyebrow": "STEP 15",
+      "descriptor": "Tapping Photo/POD from the menu opens this same screen \u2014 but photos here attach to the WHOLE LOAD, not a single line item.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-photo-review.jpg",
+          "alt": "Document the Proof of Delivery (POD)",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 32.3445,
+              "title": "Photo Type",
+              "text": "Leave it on POD \u2014 that's the default and the right category for the signed proof of delivery. Switch to Loads if you're also documenting the loaded truck."
+            },
+            {
+              "x": 55,
+              "y": 88.9477,
+              "title": "Comment",
+              "text": "Optional note \u2014 e.g., \u201csigned at gate by driver\u201d or \u201ccustomer rep refused to sign.\u201d Helps the office interpret what they see later."
+            },
+            {
+              "x": 40,
+              "y": 100.0,
+              "title": "Scan Docs",
+              "text": "Best for the signed BOL or any printed paperwork the driver hands over. The scanner crops and de-skews each page automatically."
+            },
+            {
+              "x": 55,
+              "y": 100.0,
+              "title": "Take Photos",
+              "text": "Best for the signed POD itself (when there's no separate paperwork), the loaded truck, or any condition you want recorded. Photos here attach to the load, not a line item."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "closeout"
+    },
+    {
+      "id": "ym-step-16-scan-the-pod-document",
+      "title": "Scan the POD Document",
+      "eyebrow": "STEP 16",
+      "descriptor": "Frame each page, the camera captures it. Multi-page POD docs supported \u2014 when done, tap the blue check to save.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-scan-docs.jpg",
+          "alt": "Scan the POD Document",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 12,
+              "title": "Close (X)",
+              "text": "Cancels the whole scanner session \u2014 no pages saved. Tap if you opened it by mistake."
+            },
+            {
+              "x": 55,
+              "y": 27.8,
+              "title": "Blue check \u2014 Done",
+              "text": "Saves every captured page as one document and returns you to the Photo screen. Tap this once you're satisfied with all the pages."
+            },
+            {
+              "x": 40,
+              "y": 43.5,
+              "title": "Shutter \u2014 one tap per page",
+              "text": "Manual capture. Stay in the scanner, line up the next page, tap again. Each tap adds another page to the same document."
+            },
+            {
+              "x": 55,
+              "y": 59.2,
+              "title": "Auto / Manual",
+              "text": "Auto captures the moment the page is framed. Manual waits for you to tap the shutter."
+            },
+            {
+              "x": 40,
+              "y": 75,
+              "title": "Page thumbnails",
+              "text": "Every page you've captured shows up at the bottom as a small thumbnail \u2014 quick visual count of how many you've scanned so far."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "closeout"
+    },
+    {
+      "id": "ym-step-17-review-captured-pages",
+      "title": "Review Captured Pages",
+      "eyebrow": "STEP 17",
+      "descriptor": "Quick check before saving \u2014 adjust corners, rotate, delete a bad page, or retake the whole scan.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-scan-docs-review.jpg",
+          "alt": "Review Captured Pages",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 12.414,
+              "title": "Back",
+              "text": "When you're satisfied, tap back to save the scanned pages to the load record and return to the Document screen."
+            },
+            {
+              "x": 55,
+              "y": 28.7591,
+              "title": "Page indicator (e.g., \u201c1 of 2\u201d)",
+              "text": "Shows which page you're reviewing out of the total captured. Swipe left/right to flip through each page."
+            },
+            {
+              "x": 40,
+              "y": 45.0007,
+              "title": "Retake \u2014 drops every page",
+              "text": "Throws away ALL pages from this scanning session and reopens the camera. Use only if the whole batch is unusable."
+            },
+            {
+              "x": 55,
+              "y": 61.2424,
+              "title": "Adjust \u00b7 Filters \u00b7 Rotate",
+              "text": "Per-page tools. Adjust pulls the corner handles to fix a misaligned crop. Filters toggles color / grayscale / B&W. Rotate spins the page in 90\u00b0 steps."
+            },
+            {
+              "x": 40,
+              "y": 77.5874,
+              "title": "Delete \u2014 drops only this page",
+              "text": "Removes just the page you're viewing. The rest of the scan stays. Handy if one page is blurry but the others are fine."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "closeout"
+    },
+    {
+      "id": "ym-step-18-everything-attached-to-the-load",
+      "title": "Everything Attached to the Load",
+      "eyebrow": "STEP 18",
+      "descriptor": "After scanning and snapping all your photos, the Photo screen lists every document and image attached to this load.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-photos-collection.jpg",
+          "alt": "Everything Attached to the Load",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 32.3445,
+              "title": "Photo Type tabs",
+              "text": "Filter the cards by category \u2014 POD, Other Doc, Damage, Loads, Other Photo. The current tab is Damage in this example. Switching tabs shows just that type's items."
+            },
+            {
+              "x": 55,
+              "y": 74.9317,
+              "title": "Scan Docs / Take Photos",
+              "text": "Add more to the load at any time. Scan Docs for the document scanner, Take Photos for camera shots. Once added, they appear as new cards."
+            },
+            {
+              "x": 40,
+              "y": 100.0,
+              "title": "Damage / Loads photos",
+              "text": "Camera shots show as thumbnails. Tap a card to view full-size, edit the comment, or delete."
+            },
+            {
+              "x": 55,
+              "y": 100.0,
+              "title": "PDF scans (POD, Other Doc)",
+              "text": "Multi-page scans saved through the document scanner show with a PDF icon. Tap to view all the pages."
+            },
+            {
+              "x": 40,
+              "y": 100.0,
+              "title": "Card metadata",
+              "text": "Every card shows the photo type, the system ID, the timestamp, and who captured it. The office can trace any item back to the person and moment."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "closeout"
+    },
+    {
+      "id": "ym-step-19-close-out-end-loading-loading-complete",
+      "title": "Close Out: End Loading & Loading Complete",
+      "eyebrow": "STEP 19",
+      "descriptor": "Stop your activity clock with End Loading, then finalize the load \u2014 and the driver's dwell timer \u2014 with Loading Complete.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-end-loading.jpg",
+          "alt": "Close Out: End Loading & Loading Complete",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 13.403,
+              "title": "Tap End Loading first",
+              "text": "Stops the clock on YOUR time on this load. The operator clock for this load is now closed. Loading is finished from your side; you can step away."
+            },
+            {
+              "x": 55,
+              "y": 83.7688,
+              "title": "Then tap Loading Complete",
+              "text": "Finalizes the load in the system and stops the driver's dwell-on-site timer. The load drops off your active list, Driver Signature becomes available on Load Details, and the office knows the truck can leave the yard."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "closeout"
+    },
+    {
+      "id": "ym-anytime-helping-on-a-load",
+      "title": "Helping on a Load",
+      "eyebrow": "ANYTIME",
+      "descriptor": "Multiple staff can share a load \u2014 and the app tracks everyone's time independently.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/ym-helping-context.jpg",
+          "alt": "Helping on a Load",
+          "callouts": [
+            {
+              "x": 40,
+              "y": 13.3961,
+              "title": "Anyone can join",
+              "text": "Each operator opens the load \u2192 Load Details \u2192 menu \u2192 Start Loading. No coordination needed; multiple staff can be on the same load at once."
+            },
+            {
+              "x": 55,
+              "y": 36.8392,
+              "title": "Everyone works in parallel",
+              "text": "All clocks run independently. The bars on the left show three operators with overlapping shifts on the same load."
+            },
+            {
+              "x": 40,
+              "y": 60.2823,
+              "title": "End Loading clocks you out",
+              "text": "Helpers tap End Loading to stop their personal clock. They can leave any time, even after just a few minutes \u2014 their hours are still logged."
+            },
+            {
+              "x": 55,
+              "y": 83.7254,
+              "title": "Lead closes with Loading Complete",
+              "text": "The lead operator stays past End Loading and taps Loading Complete from the action menu. That's the only action that finalizes the load in the system."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "load"
+    }
+  ]
+}

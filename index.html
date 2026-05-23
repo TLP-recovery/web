@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transload.PRO Mobile App Guides</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Portal-only styles — kept inline so the page stands alone visually
+     and the shared style.css doesn't need to know about it. */
+  .portal-main {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+  }
+  .portal-hero {
+    background: var(--navy);
+    color: var(--white);
+    padding: 3rem 2.25rem;
+    border-radius: 14px;
+    border-left: 6px solid var(--orange);
+    margin-bottom: 2.5rem;
+  }
+  .portal-hero .eyebrow {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 0.6rem;
+  }
+  .portal-hero h1 {
+    font-size: 2.4rem;
+    line-height: 1.15;
+    margin: 0 0 0.75rem 0;
+    font-weight: 700;
+  }
+  .portal-hero p {
+    font-size: 1.1rem;
+    color: #CFD8E3;
+    margin: 0;
+    max-width: 640px;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: var(--white);
+    border: 1px solid var(--gray-light);
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.12s ease-out, box-shadow 0.12s ease-out, border-color 0.12s;
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(30,58,95,0.12);
+    border-color: var(--orange);
+  }
+  .card-thumb {
+    aspect-ratio: 4 / 3;
+    background: var(--gray-fill);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid var(--gray-light);
+  }
+  .card-thumb img {
+    width: 60%;
+    max-height: 75%;
+    object-fit: contain;
+    border-radius: 6px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  }
+  .card-body { padding: 1.25rem 1.4rem 1.5rem; }
+  .card-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--orange-dk);
+    margin-bottom: 0.35rem;
+  }
+  .card-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 0 0 0.4rem 0;
+  }
+  .card-desc {
+    font-size: 0.95rem;
+    color: var(--gray-body);
+    line-height: 1.5;
+    margin: 0 0 0.9rem 0;
+  }
+  .card-meta {
+    font-size: 0.8rem;
+    color: var(--gray-body);
+  }
+  .card-cta {
+    color: var(--orange-dk);
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-top: 0.8rem;
+  }
+  .card-cta::after { content: " →"; }
+
+  .portal-foot {
+    margin-top: 3rem;
+    font-size: 0.85rem;
+    color: var(--gray-body);
+    border-top: 1px solid var(--gray-light);
+    padding-top: 1rem;
+  }
+
+  @media (max-width: 720px) {
+    .portal-hero { padding: 2rem 1.25rem; }
+    .portal-hero h1 { font-size: 1.8rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-title">Transload.PRO Mobile App Guides</div>
+  <div class="topbar-tabs">
+    <a class="tab active" href="index.html">All Guides</a>
+    <a class="tab" href="yard-mgt.html">Yard Management</a>
+    <a class="tab" href="receiving.html">Receiving</a>
+  </div>
+</header>
+
+<main class="portal-main">
+
+  <section class="portal-hero">
+    <div class="eyebrow">SC-MAN iPad App</div>
+    <h1>Mobile App User Guides</h1>
+    <p>Step-by-step workflows for forklift operators using the SC-MAN iPad app. Pick the guide that matches what you're doing today.</p>
+  </section>
+
+  <section class="cards" aria-label="Available guides">
+
+    <a class="card" href="yard-mgt.html">
+      <div class="card-thumb">
+        <img src="slides/ym-02.jpg"
+             alt="Yard Management — iPad clock-in screen">
+      </div>
+      <div class="card-body">
+        <div class="card-eyebrow">SC-MAN iPad App</div>
+        <h2 class="card-title">Yard Management</h2>
+        <p class="card-desc">Clock in, pick a terminal, load a truck, capture the POD, and close out the load. The full operator workflow end-to-end.</p>
+        <div class="card-meta">19 steps · ~20 min read</div>
+        <div class="card-cta">Open the guide</div>
+      </div>
+    </a>
+
+    <a class="card" href="receiving.html">
+      <div class="card-thumb">
+        <img src="slides/rcv-item-list.jpg"
+             alt="Receiving — iPad item-list screen">
+      </div>
+      <div class="card-body">
+        <div class="card-eyebrow">SC-MAN iPad App</div>
+        <h2 class="card-title">Receiving</h2>
+        <p class="card-desc">Receive inbound product from a rail car, container, or truck. Locate items, document damage, and close the receiver.</p>
+        <div class="card-meta">11 steps + 4 references</div>
+        <div class="card-cta">Open the guide</div>
+      </div>
+    </a>
+
+  </section>
+
+  <p class="portal-foot">
+    Looking for the Mountain Reload <em>Dry Bulk</em> training? That guide lives on its own site.
+  </p>
+
+</main>
+
+</body>
+</html>

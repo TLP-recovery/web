@@ -1,0 +1,709 @@
+{
+  "guide": "receiving",
+  "version": 1,
+  "notes": "Phase 3 batch migration. All step text copied from the original index.html. Image x/y positions for new steps are estimates — open with ?edit to refine. damaged-items is the two-screen example with refined coordinates.",
+  "steps": [
+    {
+      "id": "rcv-step-1-select-your-terminal",
+      "title": "Select Your Terminal",
+      "eyebrow": "STEP 1",
+      "descriptor": "Tap the row that matches where you're working today.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/rcv-select-terminal.jpg",
+          "alt": "Select Your Terminal",
+          "callouts": [
+            {
+              "x": 0.365631,
+              "y": 5.5603,
+              "title": "Your login",
+              "text": "Your name and email show at the top so you know you're signed in to the right account."
+            },
+            {
+              "x": 50.2742,
+              "y": 2.3072,
+              "title": "Screen title: Terminals",
+              "text": "Confirms you're on the terminal-picker screen."
+            },
+            {
+              "x": 89.5795,
+              "y": 6.6447,
+              "title": "Power button (log out)",
+              "text": "Only tap this at the end of your shift. It signs you out of the app."
+            },
+            {
+              "x": 13.7112,
+              "y": 13.1511,
+              "title": "Terminal list",
+              "text": "Every location your account has access to. Format is Terminal: City."
+            },
+            {
+              "x": 25.5941,
+              "y": 50.5625,
+              "title": "Tap your terminal",
+              "text": "Tap the row for where you're working today. The app moves to the next screen automatically — no Next or Confirm button."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "setup"
+    },
+    {
+      "id": "rcv-step-2-find-your-equipment",
+      "title": "Find Your Equipment",
+      "eyebrow": "STEP 2",
+      "descriptor": "Search for the rail car, container, or truck you're about to unload.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/rcv-search-railcar.jpg",
+          "alt": "Find Your Equipment",
+          "callouts": [
+            {
+              "x": 10.8059,
+              "y": 4.7518,
+              "title": "Back arrow",
+              "text": "Returns you to the Terminals screen if you picked the wrong one."
+            },
+            {
+              "x": 49.4505,
+              "y": 1.1329,
+              "title": "Screen title: Receivers",
+              "text": "Lists every rail car, container, and inbound truck assigned to your terminal."
+            },
+            {
+              "x": 0,
+              "y": 10.0509,
+              "title": "Search field",
+              "text": "Tap the field and type the rail car number, container ID, or any part of the description."
+            },
+            {
+              "x": 90.8425,
+              "y": 9.9216,
+              "title": "Clear button (×)",
+              "text": "Tap to wipe the search and start over."
+            },
+            {
+              "x": 18.6813,
+              "y": 13.0235,
+              "title": "Terminal heading",
+              "text": "Confirms results are filtered to your terminal — here, Napa: Fontana."
+            },
+            {
+              "x": 46.5201,
+              "y": 18.0641,
+              "title": "Match — tap to open",
+              "text": "The row shows carrier, equipment #, beams/qty, invoice, PO, D.Lock, and BOL#. The grey \"3\" badge shows the item count. Tap the row to open it."
+            }
+          ],
+          "width": 76.9
+        }
+      ],
+      "phase": "setup"
+    },
+    {
+      "id": "rcv-step-3-select-task",
+      "title": "Select Task",
+      "eyebrow": "STEP 3",
+      "descriptor": "Pick the role you're doing, then tap START TASK.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/rcv-start-task.jpg",
+          "alt": "Select Task",
+          "callouts": [
+            {
+              "x": 10.8434,
+              "y": 15.9391,
+              "title": "Back arrow",
+              "text": "Returns you to the Receivers list if you opened the wrong record."
+            },
+            {
+              "x": 50.255,
+              "y": 2.2812,
+              "title": "Screen title: Select Task",
+              "text": "Confirms you've opened a receiver and now need to choose your role."
+            },
+            {
+              "x": 17.9333,
+              "y": 93.1769,
+              "title": "Pick your task",
+              "text": "Multiple operators can run different tasks on the same equipment at the same time. Tap the role you're doing:\nIdentify Product  — verify what's being received.\nStore Product  — put product away in its location.\nUnload  — physically unload the rail car, container, or truck."
+            },
+            {
+              "x": 80.6999,
+              "y": 18.2939,
+              "title": "Tap START TASK (top right)",
+              "text": "Locks in your selection and starts the clock on the task. The same button becomes END TASK when you're done."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "setup"
+    },
+    {
+      "id": "rcv-reference-working-as-a-team",
+      "title": "Working as a Team",
+      "eyebrow": "REFERENCE",
+      "descriptor": "Multiple operators can share an unload — and the app tracks everyone's time.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/rcv-working-as-team.jpg",
+          "alt": "Timeline diagram: one rail car with three operators — Operator A (orange, short), Operator B (blue, medium), Operator C (green, full unload). A and B each end with END TASK; C ends with ACCEPT RECEIVER.",
+          "callouts": [
+            {
+              "x": 69.4394,
+              "y": 5.85531,
+              "title": "Anyone can join — Steps 1, 2, 3",
+              "text": "Each operator picks the same terminal, opens the same equipment, chooses a task (Identify Product, Store Product, or Unload), and taps Start Task. No coordination needed."
+            },
+            {
+              "x": 30.6534,
+              "y": 21.9279,
+              "title": "Everyone works in parallel",
+              "text": "Multiple operators can be on the same equipment at the same time. They can take the same role or split up — whatever the job needs."
+            },
+            {
+              "x": 75.4867,
+              "y": 55.3096,
+              "title": "When you're done helping — END TASK",
+              "text": "Support operators tap END TASK to stop their personal clock. They can leave any time, even after just a few minutes. Their hours are logged."
+            },
+            {
+              "x": 94.2541,
+              "y": 83.2512,
+              "title": "One person closes the receiver",
+              "text": "The lead operator stays past END TASK to review Located items and tap Accept Receiver. That's the only step that finalizes the receiver in the system."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "setup"
+    },
+    {
+      "id": "rcv-step-4-review-the-item-list",
+      "title": "Review the Item List",
+      "eyebrow": "STEP 4",
+      "descriptor": "Every item on the pre-receiver is shown — locate each one as you unload.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/rcv-item-list.jpg",
+          "alt": "Review the Item List",
+          "callouts": [
+            {
+              "x": 14.8054,
+              "y": 22.4197,
+              "title": "END TASK (red, top left)",
+              "text": "Tap when you've finished your role on this equipment. Don't tap until you're done."
+            },
+            {
+              "x": 27.317,
+              "y": 5.4139,
+              "title": "Camera & File counter",
+              "text": "Tap the camera to take a photo (damage, seals, the load). The (File: 0) counter shows how many photos you've attached."
+            },
+            {
+              "x": 47.9612,
+              "y": 7.3035,
+              "title": "Extras",
+              "text": "Add an item that isn't on the pre-receiver (something showed up that wasn't expected)."
+            },
+            {
+              "x": 66.7286,
+              "y": 5.8863,
+              "title": "Locate & Mark Missing",
+              "text": "[[Locate|green]] marks an item as found and put away. [[Mark Missing | red]] flags items on pre-receiver but not received. Both are walked through on the next slides."
+            },
+            {
+              "x": 82.1596,
+              "y": 54.0694,
+              "title": "Progress dashboard",
+              "text": "Shows your terminal, the equipment, the task, and a live count: Total / Yet to locate / Located / Missing."
+            },
+            {
+              "x": 23.7721,
+              "y": 100,
+              "title": "Item rows",
+              "text": "Each row is an expected item — number, pieces, linear feet, weight, PO. Use Edit Weight to update weight, or the (i) icon for more detail."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "locate"
+    },
+    {
+      "id": "rcv-step-5-locate-unloaded-items",
+      "title": "Locate Unloaded Items",
+      "eyebrow": "STEP 5",
+      "descriptor": "Tap the items you've just unloaded, then tap Locate.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/rcv-items-selected.jpg",
+          "alt": "Locate Unloaded Items",
+          "callouts": [
+            {
+              "x": 58.179,
+              "y": 78.3196,
+              "title": "Tap each item you've unloaded",
+              "text": "The row turns green to show it's selected. The counter at the right updates — here, 2 of 3 rows are selected."
+            },
+            {
+              "x": 55.4681,
+              "y": 7.9345,
+              "title": "Tap [[Locate|green]]",
+              "text": "Once your items are highlighted, tap the [[Locate|green]] button at the top. The app moves you to the next screen to record where they were put."
+            },
+            {
+              "x": 40,
+              "y": 100,
+              "title": "Tip: You can select multiple items and Locate them in one go.",
+              "text": "",
+              "noCircle": true
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "locate"
+    },
+    {
+      "id": "rcv-step-6-select-location",
+      "title": "Select Location",
+      "eyebrow": "STEP 6",
+      "descriptor": "Tell the app where you put the items, then confirm.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/rcv-select-location.jpg",
+          "alt": "Select Location",
+          "callouts": [
+            {
+              "x": 93.8371,
+              "y": 31.1155,
+              "title": "Pick the stock location",
+              "text": "Tap the row for where you put the items. The selected row turns green so you can see your choice — here, G1."
+            },
+            {
+              "x": 50.0464,
+              "y": 92.5632,
+              "title": "Tap Locate Items",
+              "text": "The green Locate Items button at the bottom confirms your choice. The selected items are now marked as Located at G1 and the app returns to the item list."
+            },
+            {
+              "x": 40,
+              "y": 76.924,
+              "title": "Tip: Use the search field at the top if your list of locations is long.",
+              "text": "",
+              "noCircle": true
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "locate"
+    },
+    {
+      "id": "rcv-step-7-items-remaining",
+      "title": "Items Remaining",
+      "eyebrow": "STEP 7",
+      "descriptor": "The list now shows only what's left — repeat Locate until everything is located.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/rcv-items-remaining.jpg",
+          "alt": "Items Remaining",
+          "callouts": [
+            {
+              "x": 82.3681,
+              "y": 73.342,
+              "title": "Counters updated",
+              "text": "Located moves up by 2, Yet to locate drops to 1. The dashboard always shows where you are."
+            },
+            {
+              "x": 51.9232,
+              "y": 93.081,
+              "title": "Only what's left is shown",
+              "text": "Located items disappear from the list. Just the items you haven't found yet remain."
+            },
+            {
+              "x": 40,
+              "y": 100,
+              "title": "Keep going",
+              "text": "Repeat the same two-step cycle for the remaining item(s):\n• Tap the row(s) you've just unloaded → tap Locate\n• Pick the stock location → tap Locate Items\n\nWhen everything is Located (or Missing), tap END TASK to finish.",
+              "noCircle": true
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "locate"
+    },
+    {
+      "id": "rcv-reference-inventory-details",
+      "title": "Inventory Details",
+      "eyebrow": "REFERENCE",
+      "descriptor": "Optional — tap the (i) icon on any item to log condition, weight, photos, and notes.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/rcv-item-detail.jpg",
+          "alt": "Inventory Details",
+          "callouts": [
+            {
+              "x": 55,
+              "y": 48.0212,
+              "title": "What you can do here",
+              "text": "",
+              "noCircle": true
+            },
+            {
+              "x": 49.1383,
+              "y": 20.5691,
+              "title": "Mark Condition",
+              "text": "Tap Good, Damaged, or Missing. Use Damaged when product arrives with visible damage so it's flagged in records."
+            },
+            {
+              "x": 91.5794,
+              "y": 15.0102,
+              "title": "Edit Weight & take photos",
+              "text": "Edit Weight opens a keypad to enter the actual weight. The camera lets you attach photos of damage, seals, labels, or anything worth recording."
+            },
+            {
+              "x": 37.0738,
+              "y": 83.4715,
+              "title": "Inventory fields",
+              "text": "Read-only details about the item — PO, size, length, pieces, linear feet, location, and image count. Green values are what's currently on file."
+            },
+            {
+              "x": 75.85249267849329,
+              "y": 90.4932,
+              "title": "Add Comment",
+              "text": "Leave a note — useful for damage descriptions or anything the next person should see."
+            }
+          ]
+        },
+        {
+          "image": "slides/rcv-item-list-closeup.jpg",
+          "alt": "Item Info",
+          "insetOf": 0,
+          "insetPosition": {
+            "x": 55,
+            "y": 12,
+            "w": 42
+          },
+          "insetLabel": "Top of item list",
+          "callouts": [
+            {
+              "x": 83.4275,
+              "y": 66.3908,
+              "title": "How to open: Tap the (i) icon on any item row.",
+              "text": "Use this screen anytime to log condition, take photos, edit weight, or add comments."
+            }
+          ]
+        }
+      ],
+      "phase": "locate"
+    },
+    {
+      "id": "rcv-reference-documenting-damaged-items",
+      "title": "Documenting Damaged Items",
+      "listHeading": "What you'll see on these screens",
+      "screens": [
+        {
+          "image": "slides/rcv-damaged-1.jpg",
+          "alt": "Inventory Details with the Damaged tab selected in the Condition selector and a 'Photo of Damage item?' prompt asking the operator to take a photo.",
+          "caption": "Inventory Details — choosing Damaged triggers a photo prompt.",
+          "callouts": [
+            {
+              "x": 55.8939,
+              "y": 16.3443,
+              "title": "Tap Damaged",
+              "text": "On Inventory Details, tap the Damaged option in the Condition selector."
+            },
+            {
+              "x": 53,
+              "y": 84.4976,
+              "title": "Tap YES on the prompt",
+              "text": "The app suggests attaching a photo. Tap YES to open the photo tool."
+            }
+          ]
+        },
+        {
+          "image": "slides/rcv-damaged-2.jpg",
+          "alt": "Photo/Document screen with Photo Type set to Damage, an empty Comment field, and Take a Photo + Save buttons.",
+          "caption": "Photo/Document — Photo Type is preset to Damage so the photo is filed correctly.",
+          "callouts": [
+            {
+              "x": 19.8546,
+              "y": 32.305,
+              "title": "Photo Type is preset to Damage",
+              "text": "Damage is already selected. Add a short Comment if helpful, then take the photo."
+            },
+            {
+              "x": 29.6502,
+              "y": 67.9365,
+              "title": "Take a Photo, then Save",
+              "text": "Tap Take a Photo, capture the damage, then tap Save. The photo and comment attach to this item's record."
+            }
+          ]
+        }
+      ],
+      "phase": "locate"
+    },
+    {
+      "id": "rcv-reference-updating-item-weight",
+      "title": "Updating Item Weight",
+      "eyebrow": "REFERENCE",
+      "descriptor": "Use when a product arrives at a different weight than the pre-receiver shows.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/rcv-edit-weight.jpg",
+          "alt": "Updating Item Weight",
+          "callouts": [
+            {
+              "x": 74.6526,
+              "y": 3.4046,
+              "title": "Tap Edit Weight",
+              "text": "Open the item's record, then tap Edit Weight in the top right. You can also reach it from the Edit Weight button on each row of the item list."
+            },
+            {
+              "x": 55,
+              "y": 33.4807,
+              "title": "Enter the actual weight",
+              "text": "Type the real weight from the scale into the field. The keypad pops up automatically."
+            },
+            {
+              "x": 66.52,
+              "y": 43.2892,
+              "title": "Tap Save",
+              "text": "Updates the weight on this item. Tap Cancel to leave the weight unchanged."
+            },
+            {
+              "x": 55,
+              "y": 76.0926,
+              "title": "When to use:",
+              "text": "Any time the actual weight differs from the pre-receiver — usually after weighing the product at the scale.",
+              "noCircle": true
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "locate"
+    },
+    {
+      "id": "rcv-step-8-all-items-processed-receiver-not-yet-done",
+      "title": "All Items Processed — Receiver Not Yet Done",
+      "eyebrow": "STEP 8",
+      "descriptor": "Your task list is empty, but the receiver still needs to be closed out.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/rcv-all-items-received.jpg",
+          "alt": "All Items Processed — Receiver Not Yet Done",
+          "callouts": [
+            {
+              "x": 82.9937,
+              "y": 86.141,
+              "title": "Final tally — items processed",
+              "text": "Yet to locate is 0, but the receiver itself isn't closed yet. Two things still need to happen."
+            },
+            {
+              "x": 15.848,
+              "y": 34.4424,
+              "title": "SUPPORT STAFF",
+              "text": "",
+              "noCircle": true
+            },
+            {
+              "x": 17.0992,
+              "y": 29.9469,
+              "title": "Tap END TASK to stop your clock",
+              "text": "If you helped on the unload but aren't responsible for closing out the receiver, tap END TASK. It ends your time on this equipment only — the receiver itself stays open."
+            },
+            {
+              "x": 55,
+              "y": 100,
+              "title": "LEAD OPERATOR (closes the receiver)",
+              "text": "",
+              "noCircle": true
+            },
+            {
+              "x": 96.1309,
+              "y": 39.6872,
+              "title": "Review Missing items (not-located icon)",
+              "text": "Tap the not-located icon (locator arrow with a slash) to see only items marked Missing. Double-check before continuing."
+            },
+            {
+              "x": 86.9557,
+              "y": 38.9379,
+              "title": "Open Located items (➤) to close out",
+              "text": "Tap the paper-plane icon to open the Located list — this is where the lead operator finalizes the receiver."
+            }
+          ],
+          "width": 77
+        }
+      ],
+      "phase": "closeout"
+    },
+    {
+      "id": "rcv-step-9-review-missing-items",
+      "title": "Review Missing Items",
+      "eyebrow": "STEP 9",
+      "descriptor": "Recover anything marked Missing by mistake.",
+      "listHeading": "What you'll see on these screens",
+      "screens": [
+        {
+          "image": "slides/rcv-missing-items-1.jpg",
+          "alt": "Review Missing Items",
+          "callouts": [
+            {
+              "x": 54.1085,
+              "y": 76.0115,
+              "title": "Review missing item list",
+              "text": "",
+              "noCircle": true
+            },
+            {
+              "x": 56.3397,
+              "y": 95.8494,
+              "title": "Scan the Missing list.",
+              "text": "If any of these items were actually on the equipment and were marked Missing by mistake, tap the row — it turns green to confirm."
+            },
+            {
+              "x": 94.2715,
+              "y": 100,
+              "title": "Tip: Use the (i) icon on a row first to verify item details before recovering it from the Missing list.",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "image": "slides/rcv-missing-items-2.jpg",
+          "alt": "Review Missing Items",
+          "callouts": [
+            {
+              "x": 69.01773652329281,
+              "y": 79.8976,
+              "title": "Select any items found after review",
+              "text": ""
+            },
+            {
+              "x": 65.9497973591319,
+              "y": 26.1131,
+              "title": "Tap Remove From Missing List",
+              "text": "Returns the selected items to the regular receiver detail list as Yet-to-Locate, so you can locate them properly. Items left here stay marked Missing."
+            }
+          ]
+        }
+      ],
+      "phase": "closeout"
+    },
+    {
+      "id": "rcv-step-10-close-the-receiver",
+      "title": "Close the Receiver",
+      "eyebrow": "STEP 10",
+      "descriptor": "Review every located item and its stock location, then accept.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/rcv-items-located.jpg",
+          "alt": "items located",
+          "callouts": [
+            {
+              "x": 46.1733,
+              "y": 40.4159,
+              "title": "Review each item's location",
+              "text": "The last value on each row is the stock location. Make sure each item is where it should be — here, two items at G1 and one at G2."
+            },
+            {
+              "x": 96.2985,
+              "y": 39.2327,
+              "title": "Drill in if you need to (i)",
+              "text": "Tap the info icon on any row to confirm details, photos, weight, or condition before accepting."
+            },
+            {
+              "x": 77.3716,
+              "y": 14.9757,
+              "title": "Tap Accept Receiver",
+              "text": "Starts the close-out. The app will then ask two final questions to finish (see Step 11)."
+            },
+            {
+              "x": 83.19521627506418,
+              "y": 100,
+              "title": "Next: Two final confirmations",
+              "text": "After Accept Receiver, the app asks if items are Ready to Ship and whether the rail car is complete.\n\nHeads-up: Only the lead operator should tap Accept Receiver. Support staff should have tapped END TASK earlier (Step 8).",
+              "noCircle": true
+            }
+          ],
+          "width": 77.2
+        }
+      ],
+      "phase": "closeout"
+    },
+    {
+      "id": "rcv-step-11-two-final-confirmations",
+      "title": "Two Final Confirmations",
+      "eyebrow": "STEP 11",
+      "descriptor": "Confirm shipping status, then close out the rail car in the system.",
+      "listHeading": "What you'll see on this screen",
+      "screens": [
+        {
+          "image": "slides/rcv-accept-receiver.jpg",
+          "alt": "Two Final Confirmations",
+          "callouts": [
+            {
+              "x": 29.2855,
+              "y": 69.858,
+              "title": "FIRST DIALOG",
+              "text": "Ready to Ship?",
+              "noCircle": true
+            },
+            {
+              "x": 26.7753,
+              "y": 65.7368,
+              "title": "All items received in good condition",
+              "text": "Ready to Ship — product enters inventory immediately and is ready for outbound.\n\nSend to CSR for review — flag this receiver for a customer service rep when there is OS&D or something looks off."
+            }
+          ]
+        },
+        {
+          "image": "slides/rcv-complete-railcar.jpg",
+          "alt": "complete railcar",
+          "callouts": [
+            {
+              "x": 27.182202466553363,
+              "y": 73.5498,
+              "title": "SECOND DIALOG",
+              "text": "Is Rail car complete?",
+              "noCircle": true
+            },
+            {
+              "x": 27.461106026931624,
+              "y": 72.5575,
+              "title": "Is Railcar Complete?",
+              "text": "Rail Car is complete — marks the rail car as unloaded in the rail system. Use when the car is empty and clear.\n\nRail Car is NOT complete — leaves the car open in the rail system (e.g., it still needs cleaning)."
+            },
+            {
+              "x": 49.77339085719266,
+              "y": 100,
+              "title": "✓  All done — receiver is complete.",
+              "text": "",
+              "noCircle": true
+            }
+          ]
+        }
+      ],
+      "phase": "confirm"
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yard Management — Transload.PRO Mobile App Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-title">Transload.PRO Mobile App Guides</div>
+  <div class="topbar-tabs">
+    <a class="tab" href="index.html">All Guides</a>
+    <a class="tab active" href="yard-mgt.html">Yard Management</a>
+    <a class="tab" href="receiving.html">Receiving</a>
+  </div>
+</header>
+
+<!-- Sticky phase strip below the topbar. callouts.js toggles .cur on scroll. -->
+<div class="phase-strip" aria-label="Workflow phases">
+  <div class="hero-flow">
+    <span class="ph" data-phase="start"><span class="num">1</span>Start the load</span>
+    <span class="sep">›</span>
+    <span class="ph" data-phase="prep"><span class="num">2</span>Prep the truck</span>
+    <span class="sep">›</span>
+    <span class="ph" data-phase="load"><span class="num">3</span>Load items</span>
+    <span class="sep">›</span>
+    <span class="ph" data-phase="closeout"><span class="num">4</span>Close out</span>
+  </div>
+</div>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="sidebar-heading">Yard Management Workflow</div>
+    <div class="sidebar-progress"><div class="sidebar-progress-bar"></div></div>
+
+    <div class="sidebar-phase">Start the load</div>
+    <ol class="sidebar-list">
+      <li><a href="#ym-step-1-clock-in"><span class="sidebar-tag">1</span><span class="sidebar-title">Clock In</span></a></li>
+      <li><a href="#ym-step-2-select-terminal-open-loads"><span class="sidebar-tag">2</span><span class="sidebar-title">Select Terminal &amp; Open Loads</span></a></li>
+      <li><a href="#ym-step-3-choose-a-load"><span class="sidebar-tag">3</span><span class="sidebar-title">Choose a Load</span></a></li>
+      <li><a href="#ym-step-4-load-details"><span class="sidebar-tag">4</span><span class="sidebar-title">Load Details</span></a></li>
+    </ol>
+
+    <div class="sidebar-phase">Prep the truck</div>
+    <ol class="sidebar-list">
+      <li><a href="#ym-step-5-the-action-menu"><span class="sidebar-tag">5</span><span class="sidebar-title">The Action Menu</span></a></li>
+      <li><a href="#ym-step-6-select-the-driver"><span class="sidebar-tag">6</span><span class="sidebar-title">Select the Driver</span></a></li>
+      <li><a href="#ym-step-7-start-loading-the-truck"><span class="sidebar-tag">7</span><span class="sidebar-title">Start Loading the Truck</span></a></li>
+    </ol>
+
+    <div class="sidebar-phase">Load items</div>
+    <ol class="sidebar-list">
+      <li><a href="#ym-step-8-open-the-bol-items"><span class="sidebar-tag">8</span><span class="sidebar-title">Open the BOL Items</span></a></li>
+      <li><a href="#ym-step-9-select-items-to-load"><span class="sidebar-tag">9</span><span class="sidebar-title">Select Items to Load</span></a></li>
+      <li><a href="#ym-step-10-mark-items-as-loaded"><span class="sidebar-tag">10</span><span class="sidebar-title">Mark Items as Loaded</span></a></li>
+      <li><a href="#ym-step-11-item-details"><span class="sidebar-tag">11</span><span class="sidebar-title">Item Details</span></a></li>
+      <li><a href="#ym-step-12-document-an-item"><span class="sidebar-tag">12</span><span class="sidebar-title">Document an Item</span></a></li>
+      <li><a href="#ym-step-13-all-items-loaded"><span class="sidebar-tag">13</span><span class="sidebar-title">All Items Loaded</span></a></li>
+      <li><a href="#ym-anytime-helping-on-a-load"><span class="sidebar-tag">Any</span><span class="sidebar-title">Helping on a Load</span></a></li>
+    </ol>
+
+    <div class="sidebar-phase">Close out</div>
+    <ol class="sidebar-list">
+      <li><a href="#ym-step-14-close-out-capture-the-pod"><span class="sidebar-tag">14</span><span class="sidebar-title">Close Out: Capture the POD</span></a></li>
+      <li><a href="#ym-step-15-document-the-proof-of-delivery-pod"><span class="sidebar-tag">15</span><span class="sidebar-title">Document the Proof of Delivery (POD)</span></a></li>
+      <li><a href="#ym-step-16-scan-the-pod-document"><span class="sidebar-tag">16</span><span class="sidebar-title">Scan the POD Document</span></a></li>
+      <li><a href="#ym-step-17-review-captured-pages"><span class="sidebar-tag">17</span><span class="sidebar-title">Review Captured Pages</span></a></li>
+      <li><a href="#ym-step-18-everything-attached-to-the-load"><span class="sidebar-tag">18</span><span class="sidebar-title">Everything Attached to the Load</span></a></li>
+      <li><a href="#ym-step-19-close-out-end-loading-loading-complete"><span class="sidebar-tag">19</span><span class="sidebar-title">Close Out: End Loading &amp; Loading Complete</span></a></li>
+    </ol>
+  </aside>
+
+  <main class="main">
+
+    <div class="hero">
+      <div class="hero-eyebrow">Transload.PRO iPad App · Yard Management</div>
+      <h1 class="hero-title">Yard Management Workflow Guide</h1>
+      <p class="hero-subtitle">Clock in, pick a terminal, load a truck, capture the POD, and close out the load — the full operator workflow end-to-end.</p>
+    </div>
+
+    <section id="ym-step-1-clock-in" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 1</span>
+        </div>
+        <h2 class="step-title">Clock In</h2>
+        <p class="descriptor">Confirm you&#x27;re clocked in, then open Yard Management.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-1-clock-in"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-1-clock-in"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-2-select-terminal-open-loads" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 2</span>
+        </div>
+        <h2 class="step-title">Select Terminal &amp; Open Loads</h2>
+        <p class="descriptor">Tap your terminal, then choose Planned Loads or All Loads.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-2-select-terminal-open-loads"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-2-select-terminal-open-loads"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-3-choose-a-load" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 3</span>
+        </div>
+        <h2 class="step-title">Choose a Load</h2>
+        <p class="descriptor">Find the load you&#x27;re going to pull and tap to open it.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-3-choose-a-load"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-3-choose-a-load"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-4-load-details" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 4</span>
+        </div>
+        <h2 class="step-title">Load Details</h2>
+        <p class="descriptor">Open the menu (top right) to access load actions.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-4-load-details"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-4-load-details"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-5-the-action-menu" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 5</span>
+        </div>
+        <h2 class="step-title">The Action Menu</h2>
+        <p class="descriptor">Tap Assign to Driver — the first step in loading a truck.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-5-the-action-menu"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-5-the-action-menu"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-6-select-the-driver" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 6</span>
+        </div>
+        <h2 class="step-title">Select the Driver</h2>
+        <p class="descriptor">Pick the driver, then tap Assign.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-6-select-the-driver"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-6-select-the-driver"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-7-start-loading-the-truck" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 7</span>
+        </div>
+        <h2 class="step-title">Start Loading the Truck</h2>
+        <p class="descriptor">Three taps, in this order: Mark as LogIn → Start Loading → Select BOL Items.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-7-start-loading-the-truck"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-7-start-loading-the-truck"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-8-open-the-bol-items" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 8</span>
+        </div>
+        <h2 class="step-title">Open the BOL Items</h2>
+        <p class="descriptor">Each line on the bill of lading appears here. Counter shows what&#x27;s still to load.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-8-open-the-bol-items"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-8-open-the-bol-items"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-9-select-items-to-load" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 9</span>
+        </div>
+        <h2 class="step-title">Select Items to Load</h2>
+        <p class="descriptor">Tap one or more rows — selected items turn orange. Counter doesn&#x27;t change until you tap Load Item.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-9-select-items-to-load"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-9-select-items-to-load"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-10-mark-items-as-loaded" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 10</span>
+        </div>
+        <h2 class="step-title">Mark Items as Loaded</h2>
+        <p class="descriptor">After Load Item, selected rows get a green check ✓ and the counter ticks down.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-10-mark-items-as-loaded"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-10-mark-items-as-loaded"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-11-item-details" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 11</span>
+        </div>
+        <h2 class="step-title">Item Details</h2>
+        <p class="descriptor">Tap (i) on any BOL item to open this screen — photos, damage notes, and Heat Number for that specific line.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-11-item-details"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-11-item-details"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-12-document-an-item" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 12</span>
+        </div>
+        <h2 class="step-title">Document an Item</h2>
+        <p class="descriptor">Tapping the camera on Item Details opens this screen. Take photos of damage or scan related docs — attached to this specific line item.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-12-document-an-item"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-12-document-an-item"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-13-all-items-loaded" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 13</span>
+        </div>
+        <h2 class="step-title">All Items Loaded</h2>
+        <p class="descriptor">Counter hits 0 / 7 — every row checked. Tap back to return to Load Details.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-13-all-items-loaded"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-13-all-items-loaded"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-14-close-out-capture-the-pod" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 14</span>
+        </div>
+        <h2 class="step-title">Close Out: Capture the POD</h2>
+        <p class="descriptor">Open the menu again. Tap Photo/POD to grab the signed proof of delivery.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-14-close-out-capture-the-pod"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-14-close-out-capture-the-pod"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-15-document-the-proof-of-delivery-pod" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 15</span>
+        </div>
+        <h2 class="step-title">Document the Proof of Delivery (POD)</h2>
+        <p class="descriptor">Tapping Photo/POD from the menu opens this same screen — but photos here attach to the WHOLE LOAD, not a single line item.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-15-document-the-proof-of-delivery-pod"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-15-document-the-proof-of-delivery-pod"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-16-scan-the-pod-document" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 16</span>
+        </div>
+        <h2 class="step-title">Scan the POD Document</h2>
+        <p class="descriptor">Frame each page, the camera captures it. Multi-page POD docs supported — when done, tap the blue check to save.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-16-scan-the-pod-document"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-16-scan-the-pod-document"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-17-review-captured-pages" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 17</span>
+        </div>
+        <h2 class="step-title">Review Captured Pages</h2>
+        <p class="descriptor">Quick check before saving — adjust corners, rotate, delete a bad page, or retake the whole scan.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-17-review-captured-pages"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-17-review-captured-pages"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-18-everything-attached-to-the-load" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 18</span>
+        </div>
+        <h2 class="step-title">Everything Attached to the Load</h2>
+        <p class="descriptor">After scanning and snapping all your photos, the Photo screen lists every document and image attached to this load.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-18-everything-attached-to-the-load"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-18-everything-attached-to-the-load"></div>
+      </div>
+    </section>
+
+    <section id="ym-step-19-close-out-end-loading-loading-complete" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">STEP 19</span>
+        </div>
+        <h2 class="step-title">Close Out: End Loading &amp; Loading Complete</h2>
+        <p class="descriptor">Stop your activity clock with End Loading, then finalize the load — and the driver&#x27;s dwell timer — with Loading Complete.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-step-19-close-out-end-loading-loading-complete"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-step-19-close-out-end-loading-loading-complete"></div>
+      </div>
+    </section>
+
+    <section id="ym-anytime-helping-on-a-load" class="step">
+      <div class="step-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">ANYTIME</span>
+        </div>
+        <h2 class="step-title">Helping on a Load</h2>
+        <p class="descriptor">Multiple staff can share a load — and the app tracks everyone&#x27;s time independently.</p>
+      </div>
+      <div class="step-body">
+        <div class="annotated-screens" data-step-id="ym-anytime-helping-on-a-load"></div>
+        <div class="callout-list-wrap" data-callout-list-for="ym-anytime-helping-on-a-load"></div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+  // T-04: flag REFERENCE and ANYTIME sections so CSS can wrap them in the
+  // cream container — both are "look at this when X happens" rather than
+  // required-in-sequence steps.
+  document.querySelectorAll('.step .eyebrow').forEach(function (e) {
+    if (/reference|anytime/i.test(e.textContent)) {
+      e.closest('.step').classList.add('step--reference');
+    }
+  });
+</script>
+<script src="callouts.js"></script>
+<script src="editor.js"></script>
+</body>
+</html>
